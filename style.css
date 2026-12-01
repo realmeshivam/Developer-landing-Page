@@ -1,0 +1,139 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    line-height: 1.4em;
+    font-weight: 300;
+    font-family: "roboto",sans-serif;
+}
+.herosection{
+    background-image: url("images/HD-wallpaper-man-sitting-in-front-of-a-computer.jpg");
+    min-height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.textcontainer{
+    color: white;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-top: 64px;
+    padding-left: 16px;   
+}
+.lgtext{
+    font-size: 72px;
+    font-weight: 400;
+}
+.blackbox{
+    background-color: black;
+    padding: 50px;
+}
+.blackbox h2{
+    font-weight: 300;
+    font-size: 72px;
+    color: white;
+    text-align: center;
+
+}
+.blackbox h2 span{
+    font-weight: 400;
+}
+.WORK{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+    max-width: 1100px;
+    margin: 50px auto;
+}
+.card{
+    max-width: 320px;
+    border-radius: 10px;
+    box-shadow: 3px 5px 5px rgba(1, 1, 1,0.2);
+    transition: 0.2s ease-in-out;
+    overflow: hidden;
+}
+.card:hover{
+    transform: scale(1.04);
+    box-shadow: 3px 5px 5px rgba(1, 1, 1,0.3);
+    transition: 0.2s ease-in-out;
+}
+.imagecontainer img{
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+}
+.griditem{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cardcontainer{
+    padding: 20px;
+}
+.cardcontainer h3{
+    margin-bottom: 10px;
+}
+.bottomsection{
+    display: flex;
+}
+.bottomsection h2{
+    margin-bottom: 20px;
+    font-size: 40px;
+    font-weight: 400;
+}
+.bottomsection p{
+    margin-bottom: 15px;
+}
+.contact{
+    background-color: rgb(132, 206, 132);
+}
+.about{
+    background-color: grey;
+}
+.contact,.about{
+    min-height: 300px;
+    padding: 32px;
+    color: white;
+}
+.about p,.contact p{
+    margin-bottom: 20px;
+}
+.about h2,.contact h2{
+    font-size: 64px;
+    font-weight: 300;
+}
+footer{
+    text-align: center;
+    text-transform: uppercase;
+    background-color: black;
+    padding: 50px;
+    color: white;
+    font-size: 50px;
+}
+@media (max-width:786px){
+    .herosection{
+        min-height: 50vh;
+    }
+    .textcontainer{
+        padding: 10px 0;
+        text-align: center;
+    }
+    .lgtext{
+        font-size: 32px;
+    }
+    .blackbox h2{
+       font-size: 24px;  
+    }
+    .blackbox h2 span{
+       font-size: 32px;
+       font-weight: 400;  
+    }
+    .bottomsection{
+        flex-direction: column;
+    }
+}
